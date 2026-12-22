@@ -1,0 +1,150 @@
+{
+  "seed": 1729,
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "clean": {
+    "train_shape": [
+      300,
+      5
+    ],
+    "test_shape": [
+      100,
+      5
+    ],
+    "max_gap": 2.120650322012807e-10,
+    "numpy_rmse": 8.343119007173453e-11,
+    "reference_rmse": 1.7139916320827312e-15,
+    "steps": 124,
+    "stop": "gradient",
+    "learning_rate": 0.1,
+    "max_iter": 10000,
+    "tol": 1e-10
+  },
+  "noisy": {
+    "train_shape": [
+      300,
+      5
+    ],
+    "test_shape": [
+      100,
+      5
+    ],
+    "max_gap": 2.0617862972471812e-10,
+    "numpy_rmse": 0.688464033690135,
+    "reference_rmse": 0.688464033682871,
+    "steps": 124,
+    "stop": "gradient",
+    "learning_rate": 0.1,
+    "max_iter": 10000,
+    "tol": 1e-10
+  },
+  "collinear": {
+    "train_shape": [
+      300,
+      7
+    ],
+    "test_shape": [
+      100,
+      7
+    ],
+    "max_gap": 2.300937218535637e-10,
+    "numpy_rmse": 9.662827456371615e-11,
+    "reference_rmse": 2.844880157233035e-15,
+    "steps": 119,
+    "stop": "gradient",
+    "learning_rate": 0.1,
+    "max_iter": 10000,
+    "tol": 1e-10
+  },
+  "knn": {
+    "train_shape": [
+      380,
+      4
+    ],
+    "test_shape": [
+      120,
+      4
+    ],
+    "agreement": 1.0,
+    "mismatches": [],
+    "accuracy": 0.9,
+    "k": 5,
+    "batch_size": 13
+  },
+  "kmeans": {
+    "shape": [
+      300,
+      2
+    ],
+    "init": [
+      [
+        -5.0,
+        -3.0
+      ],
+      [
+        -4.0,
+        -1.0
+      ],
+      [
+        5.0,
+        -3.0
+      ]
+    ],
+    "centers": [
+      [
+        -5.009770616168712,
+        -2.079660285883936
+      ],
+      [
+        -0.02974153449560026,
+        4.971197015463965
+      ],
+      [
+        5.016389034805333,
+        -1.9707391139369421
+      ]
+    ],
+    "reference_centers": [
+      [
+        -5.009770616168711,
+        -2.0796602858839344
+      ],
+      [
+        -0.029741534495600238,
+        4.971197015463965
+      ],
+      [
+        5.016389034805335,
+        -1.9707391139369421
+      ]
+    ],
+    "max_gap": 1.7763568394002505e-15,
+    "mismatches": [],
+    "inertia": 157.43811738493525,
+    "reference_inertia": 157.43811738493534,
+    "steps": 3,
+    "reassignments": 0,
+    "stop": "movement",
+    "alternate_init": [
+      [
+        -5.0,
+        -3.0
+      ],
+      [
+        -4.0,
+        -1.0
+      ],
+      [
+        3.0,
+        4.0
+      ]
+    ],
+    "alternate_inertia": 3820.4081488535544,
+    "alternate_reference_inertia": 3820.4081488535535
+  }
+}
